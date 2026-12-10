@@ -1,0 +1,118 @@
+2026-12-09 12:00:45,470 - INFO - --- Starting Pipeline Run ---
+2026-12-09 12:02:35,187 - INFO - --- Starting Pipeline Run ---
+2026-12-09 12:11:48,565 - INFO - --- Starting Pipeline Run ---
+2026-12-09 12:11:49,468 - INFO - Extracting shop.categories...
+2026-12-09 12:12:53,018 - ERROR - Failed to extract data from categories: (psycopg.OperationalError) connection failed: connection to server at "3.65.151.229", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+Multiple connection attempts failed. All failures were:
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '3.71.225.44': connection failed: connection to server at "3.71.225.44", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '18.196.8.182': connection failed: connection to server at "18.196.8.182", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '3.65.151.229': connection failed: connection to server at "3.65.151.229", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+2026-12-09 12:12:53,020 - WARNING - Skipping load for categories - no data.
+2026-12-09 12:12:53,020 - INFO - Extracting shop.customers...
+2026-12-09 12:13:56,519 - ERROR - Failed to extract data from customers: (psycopg.OperationalError) connection failed: connection to server at "3.65.151.229", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+Multiple connection attempts failed. All failures were:
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '3.71.225.44': connection failed: connection to server at "3.71.225.44", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '18.196.8.182': connection failed: connection to server at "18.196.8.182", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '3.65.151.229': connection failed: connection to server at "3.65.151.229", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+2026-12-09 12:13:56,519 - WARNING - Skipping load for customers - no data.
+2026-12-09 12:13:56,519 - INFO - Extracting shop.addresses...
+2026-12-09 12:15:00,028 - ERROR - Failed to extract data from addresses: (psycopg.OperationalError) connection failed: connection to server at "3.65.151.229", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+Multiple connection attempts failed. All failures were:
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '3.71.225.44': connection failed: connection to server at "3.71.225.44", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '18.196.8.182': connection failed: connection to server at "18.196.8.182", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '3.65.151.229': connection failed: connection to server at "3.65.151.229", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+2026-12-09 12:15:00,028 - WARNING - Skipping load for addresses - no data.
+2026-12-09 12:15:00,028 - INFO - Extracting shop.products...
+2026-12-09 12:16:03,485 - ERROR - Failed to extract data from products: (psycopg.OperationalError) connection failed: connection to server at "3.71.225.44", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+Multiple connection attempts failed. All failures were:
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '18.196.8.182': connection failed: connection to server at "18.196.8.182", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '3.65.151.229': connection failed: connection to server at "3.65.151.229", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '3.71.225.44': connection failed: connection to server at "3.71.225.44", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+2026-12-09 12:16:03,485 - WARNING - Skipping load for products - no data.
+2026-12-09 12:16:03,485 - INFO - Extracting shop.orders...
+2026-12-09 12:17:06,992 - ERROR - Failed to extract data from orders: (psycopg.OperationalError) connection failed: connection to server at "18.196.8.182", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+Multiple connection attempts failed. All failures were:
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '3.65.151.229': connection failed: connection to server at "3.65.151.229", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '3.71.225.44': connection failed: connection to server at "3.71.225.44", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '18.196.8.182': connection failed: connection to server at "18.196.8.182", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+2026-12-09 12:17:06,993 - WARNING - Skipping load for orders - no data.
+2026-12-09 12:17:06,993 - INFO - Extracting shop.order_items...
+2026-12-09 12:18:10,417 - ERROR - Failed to extract data from order_items: (psycopg.OperationalError) connection failed: connection to server at "3.65.151.229", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+Multiple connection attempts failed. All failures were:
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '3.71.225.44': connection failed: connection to server at "3.71.225.44", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '18.196.8.182': connection failed: connection to server at "18.196.8.182", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '3.65.151.229': connection failed: connection to server at "3.65.151.229", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+2026-12-09 12:18:10,418 - WARNING - Skipping load for order_items - no data.
+2026-12-09 12:18:10,418 - INFO - Extracting shop.payments...
+2026-12-09 12:19:13,813 - ERROR - Failed to extract data from payments: (psycopg.OperationalError) connection failed: connection to server at "3.71.225.44", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+Multiple connection attempts failed. All failures were:
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '18.196.8.182': connection failed: connection to server at "18.196.8.182", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '3.65.151.229': connection failed: connection to server at "3.65.151.229", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+- host: 'aws-1-eu-central-1.pooler.supabase.com', port: 5432, hostaddr: '3.71.225.44': connection failed: connection to server at "3.71.225.44", port 5432 failed: Connection timed out (0x0000274C/10060)
+	Is the server running on that host and accepting TCP/IP connections?
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+2026-12-09 12:19:13,814 - WARNING - Skipping load for payments - no data.
+2026-12-09 12:19:13,814 - INFO - --- Pipeline Run Complete ---
+2026-12-09 12:25:29,218 - INFO - --- Starting Pipeline Run ---
+2026-12-09 12:25:29,499 - INFO - Extracting shop.categories...
+2026-12-09 12:25:33,487 - INFO - Successful extracted 8 rows from categories
+2026-12-09 12:25:33,487 - INFO - Loading 8 rows into staging.categories...
+2026-12-09 12:25:33,608 - INFO - Successfully loaded categories to staging.
+2026-12-09 12:25:33,608 - INFO - Extracting shop.customers...
+2026-12-09 12:25:34,549 - INFO - Successful extracted 310 rows from customers
+2026-12-09 12:25:34,549 - INFO - Loading 310 rows into staging.customers...
+2026-12-09 12:25:34,585 - INFO - Successfully loaded customers to staging.
+2026-12-09 12:25:34,586 - INFO - Extracting shop.addresses...
+2026-12-09 12:25:35,933 - INFO - Successful extracted 465 rows from addresses
+2026-12-09 12:25:35,934 - INFO - Loading 465 rows into staging.addresses...
+2026-12-09 12:25:35,969 - INFO - Successfully loaded addresses to staging.
+2026-12-09 12:25:35,969 - INFO - Extracting shop.products...
+2026-12-09 12:25:36,699 - INFO - Successful extracted 48 rows from products
+2026-12-09 12:25:36,700 - INFO - Loading 48 rows into staging.products...
+2026-12-09 12:25:36,717 - INFO - Successfully loaded products to staging.
+2026-12-09 12:25:36,717 - INFO - Extracting shop.orders...
+2026-12-09 12:25:38,092 - INFO - Successful extracted 1500 rows from orders
+2026-12-09 12:25:38,092 - INFO - Loading 1500 rows into staging.orders...
+2026-12-09 12:25:38,163 - INFO - Successfully loaded orders to staging.
+2026-12-09 12:25:38,163 - INFO - Extracting shop.order_items...
+2026-12-09 12:25:41,099 - INFO - Successful extracted 3651 rows from order_items
+2026-12-09 12:25:41,100 - INFO - Loading 3651 rows into staging.order_items...
+2026-12-09 12:25:41,256 - INFO - Successfully loaded order_items to staging.
+2026-12-09 12:25:41,256 - INFO - Extracting shop.payments...
+2026-12-09 12:25:42,359 - INFO - Successful extracted 1583 rows from payments
+2026-12-09 12:25:42,359 - INFO - Loading 1583 rows into staging.payments...
+2026-12-09 12:25:42,439 - INFO - Successfully loaded payments to staging.
+2026-12-09 12:25:42,439 - INFO - --- Pipeline Run Complete ---
