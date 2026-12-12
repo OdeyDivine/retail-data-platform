@@ -495,6 +495,4 @@ More importantly, the project emphasizes reproducibility, data quality, and data
 
 ## GitHub
 
-GitHub: https://github.com/OdeyDivine
-
 Project Repository: https://github.com/OdeyDivine/retail-data-platform
