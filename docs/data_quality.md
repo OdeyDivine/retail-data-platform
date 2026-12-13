@@ -1,4 +1,5 @@
 # Data Quality Report
+This report documents the data quality issues identified in the source tables and the proposed actions to improve data consistency, completeness, and reliability.
 
 ## 1. Customers Table
 - **Total Rows:** 310
